@@ -1,0 +1,1 @@
+A robust web application designed for efficient ride and driver management. This project leverages JavaScript for seamless integration and dynamic state management, ensuring high-performance data handling and a smooth, low-latency experience for both drivers and passengers.
